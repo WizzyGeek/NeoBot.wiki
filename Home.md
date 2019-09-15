@@ -16,13 +16,13 @@ aliases: $c, $ch, $cha<br>
 **$ping**: returns the latency<br>
 
 **$unban**: unbans a member<br>
-*usage*:unbanning a member <br >for eg: ubanning a member 'example#2341'<br>
+*usage*: unbanning a member <br >for eg: ubanning a member 'example#2341'<br>
 `$unban example#2341`<br>
 <br>
 **$ban**: bans a member<br>
 *usage*: `$ban @example#2341 <reason>`<br>
 <br>
-**$kick**:kicks a member<br>
+**$kick**: kicks a member<br>
 *usage*: `$kick @example#2341 <reason>`<br>
 <br>
 **$clear**: deletes amount of specified messages in a channel, default value is 5.
