@@ -4,6 +4,7 @@ This bot is very buggy at the moment.<br>
 It is centered around a ai command for collecting training data in sqlite3 from the discord platform.<br>
 ***
 ## commands
+
 **$chat** : chats with the ai currently doesn't work.<br>
 aliases: $c, $ch, $cha<br>
 <br>
@@ -25,6 +26,6 @@ aliases: $c, $ch, $cha<br>
 **$kick**: kicks a member<br>
 *usage*: `$kick @example#2341 <reason>`<br>
 <br>
-**$clear**: deletes amount of specified messages in a channel, default value is 5.
+**$clear**: deletes amount of specified messages in a channel, default value is 5.<br>
 *usage*: for clearing 5 messages `$clear`<br>
     for clearing 'x' amount of messages `$clear x` where x is a positive integer!
