@@ -1,7 +1,8 @@
 # _Korosensei_
 ***
-This bot is very buggy at the moment.<br>
-It is centered around a ai command for collecting training data in sqlite3 from the discord platform.<br>
+The bot was created for discord, if you wish to use(host) the bot then please modify the information contained in the config dictionary
+The bot has an ai command for collecting training data in sqlite3 from the discord platform.<br>
+But this is very basic and we will be switching to deep learning.
 ***
 ## commands
 
